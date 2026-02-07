@@ -1,0 +1,19 @@
+---
+description: Use uv for Python packaging, management, and runtime
+alwaysApply: true
+---
+
+# Use uv for Python tooling
+
+- Always use `uv` as the package manager, project manager, and runtime.
+- Prefer `uv` commands over `pip`, `pipx`, `poetry`, `pdm`, `rye`, `virtualenv`, or `python -m venv`.
+- Use `uv run` for execution, `uv sync` for installing, and `uv add`/`uv remove` for deps.
+
+Examples:
+
+```
+uv sync
+uv add requests
+uv remove requests
+uv run python -m pytest
+```
